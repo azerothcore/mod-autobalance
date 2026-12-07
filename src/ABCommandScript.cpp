@@ -156,9 +156,9 @@ bool AutoBalance_CommandScript::HandleABCreatureStatsCommand(ChatHandler* handle
     handler->PSendSysMessage(ABGetLocaleText(locale, "creature_difficulty_level").c_str(), targetABInfo->instancePlayerCount);
 
     // summon
-    if (target->IsSummon() && targetABInfo->summoner && targetABInfo->isCloneOfSummoner)
+    if (target->IsSummon() && targetABInfo->summonerGUID && targetABInfo->isCloneOfSummoner)
         handler->PSendSysMessage(ABGetLocaleText(locale, "clone_of_summon").c_str(), targetABInfo->summonerName, targetABInfo->summonerLevel);
-    else if (target->IsSummon() && targetABInfo->summoner)
+    else if (target->IsSummon() && targetABInfo->summonerGUID)
         handler->PSendSysMessage(ABGetLocaleText(locale, "summon_of_summon").c_str(), targetABInfo->summonerName, targetABInfo->summonerLevel);
     else if (target->IsSummon())
         handler->PSendSysMessage(ABGetLocaleText(locale, "summon_without_summoner").c_str());

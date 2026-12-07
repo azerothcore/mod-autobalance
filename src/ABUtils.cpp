@@ -54,11 +54,11 @@ void AddCreatureToMapCreatureList(Creature* creature, bool addToCreatureList, bo
             creature->ToTempSummon()->GetSummoner() &&
             creature->ToTempSummon()->GetSummoner()->ToCreature())
         {
-            creatureABInfo->summoner      = creature->ToTempSummon()->GetSummoner()->ToCreature();
-            creatureABInfo->summonerName  = creatureABInfo->summoner->GetName();
-            creatureABInfo->summonerLevel = creatureABInfo->summoner->GetLevel();
+            Creature* summoner = creature->ToTempSummon()->GetSummoner()->ToCreature();
 
-            Creature* summoner = creatureABInfo->summoner;
+            creatureABInfo->summonerGUID  = summoner->GetGUID();
+            creatureABInfo->summonerName  = summoner->GetName();
+            creatureABInfo->summonerLevel = summoner->GetLevel();
 
             if (!summoner)
             {

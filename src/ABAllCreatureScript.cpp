@@ -559,7 +559,7 @@ void AutoBalance_AllCreatureScript::ModifyCreatureAttributes(Creature* creature)
         // handle "special" creatures
         // note that these already passed a more complex check above
         if (
-            (creature->IsTotem() && creature->IsSummon() && creatureABInfo->summoner && creatureABInfo->summoner->IsPlayer()) ||
+            (creature->IsTotem() && creature->IsSummon() && creatureABInfo->GetSummoner(creature) && creatureABInfo->GetSummoner(creature)->IsPlayer()) ||
             (
                 creature->IsCritter() && creatureABInfo->UnmodifiedLevel <= 5 && creature->GetMaxHealth() <= 100
                 )
@@ -1487,7 +1487,7 @@ bool AutoBalance_AllCreatureScript::_isSummonCloneOfSummoner(Creature* summon)
     AutoBalanceCreatureInfo* summonABInfo = summon->CustomData.GetDefault<AutoBalanceCreatureInfo>("AutoBalanceCreatureInfo");
 
     // get the saved summoner
-    Creature* summoner = summonABInfo->summoner;
+    Creature* summoner = summonABInfo->GetSummoner(summon);
 
     // if the summoner doesn't exist
     if (!summoner)
