@@ -8,6 +8,7 @@
 #include "AutoBalance.h"
 
 #include "MapMgr.h"
+#include "ObjectMgr.h"
 
 void AutoBalance_AllCreatureScript::OnBeforeCreatureSelectLevel(const CreatureTemplate* /*creatureTemplate*/, Creature* creature, uint8& level)
 {

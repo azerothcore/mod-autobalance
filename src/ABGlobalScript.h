@@ -5,6 +5,7 @@
 #ifndef __AB_GLOBAL_SCRIPT_H
 #define __AB_GLOBAL_SCRIPT_H
 
+#include "ObjectMgr.h"
 #include "ScriptMgr.h"
 
 class AutoBalance_GlobalScript : public GlobalScript {
