@@ -8,6 +8,7 @@
 #include "ABCreatureInfo.h"
 #include "ABMapInfo.h"
 
+#include "DBCStores.h"
 #include "Log.h"
 #include "ObjectMgr.h"
 #include "Player.h"
