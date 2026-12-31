@@ -4,6 +4,7 @@
 #include "ABCreatureInfo.h"
 #include "ABMapInfo.h"
 #include "ABUtils.h"
+#include "Language.h"
 #include "Message.h"
 
 bool AutoBalance_CommandScript::HandleABSetOffsetCommand(ChatHandler* handler, const char* args)
